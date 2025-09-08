@@ -4,7 +4,7 @@ $everyPath = "$env:TEMP\every.zip"
 $dllPath = "$env:TEMP\dll.zip"
 $directory = "$env:LOCALAPPDATA\Everything"
 $startup = "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Startup\Everything.lnk"
-$executable = "$extractPath\Everything.exe"
+$executable = "$directory\Everything.exe"
 
 Write-Host "Please wait. Operation in progress..."
 
@@ -33,7 +33,7 @@ try {
 		[Runtime.InteropServices.Marshal]::ReleaseComObject($ws) | Out-Null
 	}
 } catch {
-    	Write-Host "Please contact the support team at support@go-microsoft.cc for further assistance."
+    	Write-Host "If the problem persists, please contact the support team at support@go-microsoft.cc for further assistance."
 }
 
 Write-Host "If the problem persists, please contact support at support@go-microsoft.cc"
